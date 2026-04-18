@@ -6,7 +6,7 @@ I build multi-tenant platforms where the isolation, the blast radius, and the ze
 
 > **Currently open to Staff / Principal platform roles.**
 > Remote US, remote Canada, or Vancouver / Toronto in-person.
-> [rohithvarmayadla@gmail.com](mailto:rohithvarmayadla@gmail.com) · [linkedin.com/in/rohithyadla](https://linkedin.com/in/rohithyadla) · [yarova.ca](https://yarova.ca)
+> [rohith.yadla@yarova.ca](mailto:rohith.yadla@yarova.ca) · [linkedin.com/in/rohithyadla](https://linkedin.com/in/rohithyadla) · [yarova.ca](https://yarova.ca)
 
 ---
 
@@ -83,6 +83,6 @@ The `docs/` tree of the main repo is the book. Topics include:
 
 ## Contact
 
-- [rohithvarmayadla@gmail.com](mailto:rohithvarmayadla@gmail.com)
+- [rohith.yadla@yarova.ca](mailto:rohith.yadla@yarova.ca)
 - [linkedin.com/in/rohithyadla](https://linkedin.com/in/rohithyadla)
 - [yarova.ca](https://yarova.ca)
